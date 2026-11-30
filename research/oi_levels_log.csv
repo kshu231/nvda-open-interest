@@ -175,3 +175,10 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-11-30,SPY,2026-11-30,727,C+P,22298,,4,,,,727P 16.7K
 2026-11-30,SPY,2026-11-30,750/725,C/P,,,5,,,,750C 18.2K; 725P 11.3K
 2026-11-30,NVDA,2026-11-30,150,C+P,13794,,1,,,,spot 149.31; 145P 7.2K; 152.5C 5.6K; MaxPain 150; 1sd ±3.7
+2026-11-30,SPY,2026-11-30,735,C+P (vol wall),22721,616418,2,yes,13:19,held (resistance),HOD 735.27; 735C vol 538K = 40x OI; trend score ~5 then -> not traded (counter-trend)
+2026-11-30,SPY,2026-11-30,730,C+P,22362,,3,yes,AM,pivot AM,AM range 728.8-733.5
+2026-11-30,SPY,2026-11-30,727/725,P,,,4-5,no,,untested (LOD 728.83),
+2026-11-30,SPY,2026-11-30,740/750,C,,,1,no,,untested,
+2026-11-30,SPY,2026-11-30,MAGNET1445,,,,,,14:45,733 (C512K/P382K); spot 733.09 (+0.01),1σ 0.80@12:03 -> 1.21 (expanding, not a pin sample); VIX 22.1; P(±1.5)~54%
+2026-11-30,NVDA,2026-11-30,150,C+P,13794,446061,1,yes,11:18,broken up 12:00 -> support,HOD 152.17 (152.5C vol 388K wall)
+2026-11-30,NVDA,2026-11-30,MAGNET1445,,,,,,14:45,150 (C264K/P182K); spot 151.12 (+1.10),P(±0.75)~28%
