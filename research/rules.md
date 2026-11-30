@@ -2,6 +2,13 @@
 
 Adopted by the owner; each daily review applies these. Newest first.
 
+## 2026-11-30 (from week of 11/23 review)
+1. Mid-week Friday-OI study ended (two weeks, no edge). The one open paper trade (11/30 740/741C) is still settled on Fri 12/4; no new entries.
+2. Volume wall = the strike near spot with the day's largest call volume (or put volume), and only if that volume is >= 30x its OI.
+3. Pins with VIX 20-25: allowed at half size (C tier half, <= $412) as a 3-wide fly when every other pin condition is met (1σ down >= 10% from midday high, 30+ min within ±$1.5 of the magnet, trend score < 3). VIX >= 25: no pins.
+4. Positive net GEX alone is not a pin signal; minor input only.
+5. VIX >= 25: still no put spreads (unchanged).
+
 ## Data sources (2026-11-23, owner approved)
 - Live chain: the owner's Schwab live service, `GET https://schwab-live-622871132346.us-central1.run.app/chain?symbol=SPY&expiry=YYYY-MM-DD` (or `expiry=all`). Reply: `spot`, `quoteTime`, `rate`, `expiries[].{date,t,rows}`; each row `[strike, callOI, putOI, callVol, putVol, iv]`. No bid/ask: price spreads with Black-Scholes from the row IV and say they are model mids; the owner checks the real fill. Call it sparingly (the service caps Schwab calls at 60/min for all pages); one call per expiry per review.
 - Opening OI: OCC end-of-day files on main, `git show origin/main:data/<SYM>_oi_<YYYYMMDD>.csv` (`expiry,strike,side,oi`).
@@ -13,8 +20,8 @@ Adopted by the owner; each daily review applies these. Newest first.
 2. Prefer tested resistance: a broken big OI strike, or a strike whose day volume is >= 10x its OI, retested from below with an upper wick -> sell a 1-wide call spread above it.
 3. Entry discipline: enter only inside the trigger zone written at the review; no mid-range entries.
 4. One stop, set at entry, never moved. With VIX >= 25 add a hard stop at 2x credit and accept slippage.
-5. Mid-week Friday-OI study: log only type A (call spread outside the biggest Friday call wall) and only when credit >= 0.10. Types B and C stopped.
-6. Pin rule keeps VIX < 20; keep logging "all conditions except VIX" samples (1/2 so far).
+5. (superseded 11/30) Mid-week Friday-OI study: log only type A (call spread outside the biggest Friday call wall) and only when credit >= 0.10. Types B and C stopped.
+6. (superseded 11/30 for VIX 20-25) Pin rule keeps VIX < 20; keep logging "all conditions except VIX" samples (1/2 so far).
 7. If Cboe quotes are blocked, ask for an option-chain screenshot before quoting any spread; do not work around the block.
 
 ## 2026-11-16
