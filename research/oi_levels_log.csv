@@ -168,3 +168,10 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-11-27,SPY,2026-11-27,730/735,C,,,1/4,no,,untested (HOD 729.15),
 2026-11-27,SPY,2026-11-27,CLOSE,,,,,,13:00,close 728.32 (half day; +1.62%),11:45 magnet 725 -> miss 3.32 (late grind up); netGEX +1.95B did not pin
 2026-11-27,NVDA,2026-11-27,CLOSE,,,,,,13:00,close 150.49 (+0.8%),11:45 magnet 150 -> HIT ±0.5 (0.49); 150 C+P OI 35.7K biggest
+2026-11-27,SPY,2026-11-27,CLOSE-REV,,,,,,13:00,Yahoo daily close 728.32,
+2026-11-30,SPY,2026-11-30,740,C+P,24806,,1,,,,OCC OI 11/27 EOD; open 732.44 (+0.57%) -> 732.46 at 09:51; MaxPain 727; netGEX +0.26B; 1sd ±5.8; VIX 23.25 (<25 first open since 11/13)
+2026-11-30,SPY,2026-11-30,735,C+P,22721,,2,,,,
+2026-11-30,SPY,2026-11-30,730,C+P,22362,,3,,,,
+2026-11-30,SPY,2026-11-30,727,C+P,22298,,4,,,,727P 16.7K
+2026-11-30,SPY,2026-11-30,750/725,C/P,,,5,,,,750C 18.2K; 725P 11.3K
+2026-11-30,NVDA,2026-11-30,150,C+P,13794,,1,,,,spot 149.31; 145P 7.2K; 152.5C 5.6K; MaxPain 150; 1sd ±3.7
