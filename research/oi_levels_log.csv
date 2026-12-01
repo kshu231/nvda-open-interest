@@ -191,3 +191,6 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-01,SPY,2026-12-01,735,C+P,10978,,5,,,,also 730P 6.4K
 2026-12-01,NVDA,2026-12-02,155,C+P,18878,,1,,,,nearest expiry 12/02; spot 157.97; 160C 16.6K; MaxPain 148; 1sd ±8.5
 2026-12-01,NVDA,2026-12-02,160,C+P,17995,,2,,,,
+2026-12-01,SPY,2026-12-01,735,put,2114,262347,,Y,10:15,held,1145: low 733.44 wick; no 5m close<733.5; reclaimed 736 at 10:30 -> 9:50 put setup (733/732P) triggered (paper; now model 0.045); put vol wall 124x
+2026-12-01,SPY,2026-12-01,740,call,8217,384654,,partial,10:55,held,1145: HOD 739.62 wick only to zone edge; call vol wall 47x; magnet 737-738; netGEX +2.47B; trend 2/8
+2026-12-01,NVDA,2026-12-02,160,call,16628,108534,,Y,09:58,held,1145: HOD 159.98 rejected; 157.5 put vol wall 72x = magnet; trend 1/8; netGEX +0.08B
