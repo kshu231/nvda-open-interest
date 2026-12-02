@@ -206,3 +206,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-01,NVDA,2026-12-02,155,C+P,18878,99636,1,Y,13:45,held,CLOSE1445: LOD 155.57; put vol wall 35x held; rebounded to 157.3
 2026-12-01,NVDA,2026-12-02,160,C+P,17995,167887,2,Y,09:58,held-resistance,CLOSE1445: HOD 159.98; call vol 9x OI (not a vol wall)
 2026-12-01,NVDA,2026-12-02,157.5,MAGNET1445,5401,132435,,,,,MAGNET1445: spot 157.32 dist -0.18 (160 top vol 168K is 2.7 away); expiry 12/2; VIX 19.4
+2026-12-01,SPY,2026-12-01,738,CLOSE,,,,,,pin-hit,close 739.05 vs MAGNET1445 738 dist +1.05 (within 1.5); VIX<20 tier no-trade sample (missed only 1sd contraction) would have won
+2026-12-01,NVDA,2026-12-02,157.5,CLOSE,,,,,,,close 156.42 vs MAGNET1445 157.5 dist -1.08
+2026-12-02,SPY,2026-12-02,750,C,13233,,1,,,,OCC OI 12/1 EOD; open 738.59 (-0.06%) -> 740.13 at 09:51 (+2.09sd); MaxPain 733; netGEX +1.13B; 1sd +-4.38; VIX 19.6
+2026-12-02,SPY,2026-12-02,745,C,12027,,2,,,,
+2026-12-02,SPY,2026-12-02,730,P,10174,,3,,,,
+2026-12-02,SPY,2026-12-02,740,C+P,11291,,4,,,,
+2026-12-02,SPY,2026-12-02,735,C+P,9701,,5,,,,
+2026-12-02,NVDA,2026-12-02,150,C+P,25684,,1,,,,0DTE; open 152.92 (-2.2% gap) -> 151.39; MaxPain 155; netGEX -0.03B; 1sd +-3.48; news: Senate hearing Thu 12/3 + DOJ subpoena reports
+2026-12-02,NVDA,2026-12-02,155,C+P,24945,,2,,,,
+2026-12-02,NVDA,2026-12-02,152.5,C+P,16637,,3,,,,
+2026-12-02,NVDA,2026-12-02,149,C+P,9318,,4,,,,
+2026-12-02,NVDA,2026-12-02,148,C+P,7158,,5,,,,
