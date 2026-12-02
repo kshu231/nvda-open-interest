@@ -218,3 +218,6 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-02,NVDA,2026-12-02,152.5,C+P,16637,,3,,,,
 2026-12-02,NVDA,2026-12-02,149,C+P,9318,,4,,,,
 2026-12-02,NVDA,2026-12-02,148,C+P,7158,,5,,,,
+2026-12-02,SPY,2026-12-02,738,put-volwall,5096,311192,,Y,10:15-10:30,held,1145: low 737.07 wick in 737-738 zone; reclaimed 739 at ~11:00 -> 9:50 put setup (735/734P) triggered as paper at ~0.10 (not 0.22: confirmation at 739 shrinks credit; BE ~90% -> thin) now 0.06; trend 0/8; 1sd 1.10->0.99 contracting
+2026-12-02,SPY,2026-12-02,740,call-volwall,8280,413275,,Y,09:56,rejected,1145: HOD 741.32 then back below; 50x OI; acting as resistance; magnet 739-740; netGEX +0.43B; VIX 18.8
+2026-12-02,NVDA,2026-12-02,150,C+P,25684,283709,,Y,10:25,reclaimed,1145: LOD 149.22 broke 150 then reclaimed; back above VWAP 151.30; 152.5C vol wall 33x = magnet; trend 3/8 structural (GEX-,gap,event) but intraday down-trend ended (VWAP reclaimed + 1sd contracting)
