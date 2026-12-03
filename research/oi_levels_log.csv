@@ -236,3 +236,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-02,NVDA,2026-12-02,149,C+P,9318,101649,4,Y,10:25,held,CLOSE1445: low 149.22
 2026-12-02,NVDA,2026-12-02,148,C+P,7158,45772,5,N,,untested,CLOSE1445
 2026-12-02,NVDA,2026-12-02,152.5,MAGNET1445,16637,528038,,,,,MAGNET1445: spot 152.42 dist -0.08; P(151.75-153.25)~50%; VIX 18.5; trend>=3 no pin; Senate hearing 12/3
+2026-12-02,SPY,2026-12-02,740,CLOSE,,,,,,pin-hit,close 738.86 vs MAGNET1445 740 dist -1.14 (within 1.5); 2nd straight VIX<20 'missed only 1sd' sample would have won
+2026-12-02,NVDA,2026-12-02,152.5,CLOSE,,,,,,pin-miss,close 151.72 vs MAGNET1445 152.5 dist -0.78 (just outside 0.75)
+2026-12-03,SPY,2026-12-03,740,C+P,14769,,1,,,,OCC OI 12/2 EOD; open 734.06 (-0.65% gap) -> 735.12 at 09:51 (+2.05sd); MaxPain 738; netGEX -1.06B; 1sd +-4.93; VIX 19.8 (pre 21.9); Huang Senate hearing today
+2026-12-03,SPY,2026-12-03,750,C,10897,,2,,,,
+2026-12-03,SPY,2026-12-03,745,C,9610,,3,,,,
+2026-12-03,SPY,2026-12-03,738,C+P,9914,,4,,,,
+2026-12-03,SPY,2026-12-03,736,C+P,9428,,5,,,,
+2026-12-03,NVDA,2026-12-04,150,C+P,50063,,1,,,,nearest expiry 12/04; open 147.71 (-2.6% gap) -> 148.58; MaxPain 150; netGEX +0.08B; 1sd +-8.5 to Fri; 160C 61.7K outside +-6%
+2026-12-03,NVDA,2026-12-04,152.5,C+P,47301,,2,,,,
+2026-12-03,NVDA,2026-12-04,155,C+P,41196,,3,,,,
+2026-12-03,NVDA,2026-12-04,157.5,C+P,27846,,4,,,,
+2026-12-03,NVDA,2026-12-04,148,C+P,22579,,5,,,,
