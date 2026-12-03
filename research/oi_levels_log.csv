@@ -253,3 +253,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-03,NVDA,2026-12-04,150,C+P,50063,140545,,Y,10:45-11:45,broken-up,1145: hearing-day reversal 146.10->152.16 (gap 151.72 briefly filled 11:07); trend UP 5/8; 9:50 call-spread-above-150 idea cancelled; no vol walls >=30x on 12/4
 2026-12-03,SPY,2026-12-03,740,magnet1345,8955,851227,,Y,11:30-13:15,rejected,1345: held 739-740.7 for ~1h45 then dropped to 737.8 (outside +-1.5); 1sd 2.01(12:04)->2.29->2.27 no contraction; trend 4/8 (GEX -0.91, event, lower highs since 12:45, SMH weaker) -> no pin; 9:50 739/740C zone re-entered from above (not a rebound) and credit ~0.21-0.30 too thin -> no trade
 2026-12-03,NVDA,2026-12-04,150,magnet1345,50063,201170,,Y,13:00-13:45,below,1345: faded 152.33->149.41 at VWAP 149.45; 1sd 1.50->1.45 (-3%); trend 3/8 (event, lower highs, SMH weaker) -> no pin
+2026-12-03,SPY,2026-12-03,740,C+P,14769,981851,1,Y,11:06-13:15,held-resistance,CLOSE1445: HOD 740.73 never held above; call vol wall 88x held
+2026-12-03,SPY,2026-12-03,750,C,10897,7037,2,N,,untested,CLOSE1445
+2026-12-03,SPY,2026-12-03,745,C,9610,154986,3,N,,untested,CLOSE1445
+2026-12-03,SPY,2026-12-03,738,C+P,9914,922812,4,Y,11:00/13:15,broken-up-then-lost,CLOSE1445: reclaimed 11:00-13:15 then lost; now resistance-ish
+2026-12-03,SPY,2026-12-03,736,C+P,9428,571077,5,Y,10:30,broken-up,CLOSE1445: support since 10:30
+2026-12-03,SPY,2026-12-03,739,MAGNET1445,9315,999723,,,,,MAGNET1445: spot 737.51 dist -1.49 (740 982K close 2nd); P(737.5-740.5)~45%; no pin: 1sd 2.29(13:04)->2.15 (-6%), trend ~3/8 (event, lower highs); VIX 18.9 <20 tier
+2026-12-03,NVDA,2026-12-04,150,C+P,50063,222669,1,Y,11:00-13:15,lost,CLOSE1445: above 150 11:45-13:00 then lost; spot 148.81
+2026-12-03,NVDA,2026-12-04,152.5,C+P,47301,126212,2,Y,12:00/12:45,held-resistance,CLOSE1445: HOD 152.33
+2026-12-03,NVDA,2026-12-04,155,C+P,41196,149480,3,N,,untested,CLOSE1445
+2026-12-03,NVDA,2026-12-04,157.5,C+P,27846,60670,4,N,,untested,CLOSE1445
+2026-12-03,NVDA,2026-12-04,148,C+P,22579,69360,5,Y,09:30-10:45,held,CLOSE1445: LOD 146.10 broke below at open then reclaimed
+2026-12-03,NVDA,2026-12-04,150,MAGNET1445,50063,222669,,,,,MAGNET1445: spot 148.81 dist -1.19 (outside 0.75); expiry 12/4; VIX 18.9
