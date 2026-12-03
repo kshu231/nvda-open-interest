@@ -248,3 +248,6 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-03,NVDA,2026-12-04,155,C+P,41196,,3,,,,
 2026-12-03,NVDA,2026-12-04,157.5,C+P,27846,,4,,,,
 2026-12-03,NVDA,2026-12-04,148,C+P,22579,,5,,,,
+2026-12-03,SPY,2026-12-03,738,C+P,9914,376422,,Y,11:00-11:30,broken-up,1145: gap filled (>738.86 from ~11:30); trend flipped UP 5/8 (VWAP side, higher lows, 1sd 0.75->1.76, QQQ/SMH stronger); 9:50 739/740C plan cancelled (counter-trend; a 738.5 entry would have stopped on 11:30 5m close 739.43)
+2026-12-03,SPY,2026-12-03,740,call-volwall,8955,310085,,Y,11:06,testing,1145: HOD 739.56; 34.6x OI; 738C 66x; 735P put vol wall 38x; magnet 735-736 (AM range); netGEX +0.42B; VIX 18.7
+2026-12-03,NVDA,2026-12-04,150,C+P,50063,140545,,Y,10:45-11:45,broken-up,1145: hearing-day reversal 146.10->152.16 (gap 151.72 briefly filled 11:07); trend UP 5/8; 9:50 call-spread-above-150 idea cancelled; no vol walls >=30x on 12/4
