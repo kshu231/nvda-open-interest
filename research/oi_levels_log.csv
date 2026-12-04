@@ -279,3 +279,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-04,NVDA,2026-12-04,141,C+P,7422,,5,,,,
 2026-12-04,SPY,2026-12-04,730,C+P,30669,412747,,Y,10:00-11:00,held-so-far,1145: LOD 728.92 broke briefly then higher lows 729.35/729.42/729.70; magnet 730; 732C call vol wall 69x at VWAP 732.03; 735C 43x; 9:50 735/736C zone 733.5-734.5 not reached since 10:00 (max 732.52); trend 5/8; VIX 20.28 rising; netGEX -3.49B
 2026-12-04,NVDA,2026-12-04,140,C+P,32374,194380,,Y,09:30-10:00,broken-resistance,1145: LOD 136.51 then back to VWAP 138.73; trend 4/8; 140C 26x (no wall); no trade per 9:50
+2026-12-04,SPY,2026-12-04,730,magnet1345,30669,751415,,Y,12:30-13:45,broken,1345: new LOD 727.45 (13:00); within +-1.5 of 730 since 12:45; 1sd 1.64(12:05)->1.89 expanding; trend 6/8; VIX 20.76 (20-25 tier); netGEX -4.06B -> no pin; also past Fri 13:00 entry cutoff
+2026-12-04,NVDA,2026-12-04,140,magnet1345,32374,296137,,Y,11:45-13:45,pin-range,1345: 137.89-140.00 since 11:45; 1sd 1.07(11:37)->0.96 (-10%) OK; but trend 4/8 (VIX>20 rising, GEX-, gap, event) -> no pin; VIX 20-25 tier sample
