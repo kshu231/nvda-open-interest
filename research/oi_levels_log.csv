@@ -277,3 +277,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-04,NVDA,2026-12-04,143,C+P,9385,,3,,,,
 2026-12-04,NVDA,2026-12-04,142,C+P,7925,,4,,,,
 2026-12-04,NVDA,2026-12-04,141,C+P,7422,,5,,,,
+2026-12-04,SPY,2026-12-04,730,C+P,30669,412747,,Y,10:00-11:00,held-so-far,1145: LOD 728.92 broke briefly then higher lows 729.35/729.42/729.70; magnet 730; 732C call vol wall 69x at VWAP 732.03; 735C 43x; 9:50 735/736C zone 733.5-734.5 not reached since 10:00 (max 732.52); trend 5/8; VIX 20.28 rising; netGEX -3.49B
+2026-12-04,NVDA,2026-12-04,140,C+P,32374,194380,,Y,09:30-10:00,broken-resistance,1145: LOD 136.51 then back to VWAP 138.73; trend 4/8; 140C 26x (no wall); no trade per 9:50
