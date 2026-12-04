@@ -281,3 +281,16 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-04,NVDA,2026-12-04,140,C+P,32374,194380,,Y,09:30-10:00,broken-resistance,1145: LOD 136.51 then back to VWAP 138.73; trend 4/8; 140C 26x (no wall); no trade per 9:50
 2026-12-04,SPY,2026-12-04,730,magnet1345,30669,751415,,Y,12:30-13:45,broken,1345: new LOD 727.45 (13:00); within +-1.5 of 730 since 12:45; 1sd 1.64(12:05)->1.89 expanding; trend 6/8; VIX 20.76 (20-25 tier); netGEX -4.06B -> no pin; also past Fri 13:00 entry cutoff
 2026-12-04,NVDA,2026-12-04,140,magnet1345,32374,296137,,Y,11:45-13:45,pin-range,1345: 137.89-140.00 since 11:45; 1sd 1.07(11:37)->0.96 (-10%) OK; but trend 4/8 (VIX>20 rising, GEX-, gap, event) -> no pin; VIX 20-25 tier sample
+2026-12-04,SPY,2026-12-04,750,C,42638,15115,1,N,,untested,CLOSE1445: HOD 736.20
+2026-12-04,SPY,2026-12-04,730,C+P,30669,923192,2,Y,10:00/12:30-14:45,broken-then-pin,CLOSE1445: LOD 727.45 (13:00); became magnet; 730P vol 23x (no wall); 729P 96x put vol wall below
+2026-12-04,SPY,2026-12-04,745,C,30052,52919,3,N,,untested,CLOSE1445
+2026-12-04,SPY,2026-12-04,735,C+P,26611,469353,4,Y,09:30-09:45,broken-resistance,CLOSE1445: lost at open, never reclaimed (max after 10:00 732.79)
+2026-12-04,SPY,2026-12-04,740,C+P,26349,209825,5,N,,untested,CLOSE1445
+2026-12-04,SPY,2026-12-04,732,call-volwall,2794,471473,,Y,11:45,held,CLOSE1445: 169x OI; 731C 311x; capped every rebound
+2026-12-04,SPY,2026-12-04,730,MAGNET1445,30669,923192,,,,,MAGNET1445: spot 729.42 dist -0.58; P(728.5-731.5)~55%; no pin (trend 6/8, 1sd expanding 1.64->1.93); VIX 20.3 (20-25 tier)
+2026-12-04,NVDA,2026-12-04,140,C+P,32374,331829,1,Y,09:30-11:45,broken-then-magnet,CLOSE1445: 140C vol 47x = call vol wall, capped (HOD after 10:00 140.00)
+2026-12-04,NVDA,2026-12-04,135,C+P,23206,144609,2,N,,untested,CLOSE1445: LOD 136.51
+2026-12-04,NVDA,2026-12-04,143,C+P,9385,83441,3,N,,untested,CLOSE1445: HOD 141.18
+2026-12-04,NVDA,2026-12-04,142,C+P,7925,94704,4,N,,untested,CLOSE1445
+2026-12-04,NVDA,2026-12-04,141,C+P,7422,106505,5,Y,09:30,held-resistance,CLOSE1445: HOD 141.18 at open
+2026-12-04,NVDA,2026-12-04,140,MAGNET1445,32374,331829,,,,,MAGNET1445: spot 139.33 dist -0.67; P(139.25-140.75)~27%; pin sample VIX 20-25 tier: 1sd -13% + range OK, missed trend<3 (4/8) -> no trade; outcome at close
