@@ -265,3 +265,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-03,NVDA,2026-12-04,157.5,C+P,27846,60670,4,N,,untested,CLOSE1445
 2026-12-03,NVDA,2026-12-04,148,C+P,22579,69360,5,Y,09:30-10:45,held,CLOSE1445: LOD 146.10 broke below at open then reclaimed
 2026-12-03,NVDA,2026-12-04,150,MAGNET1445,50063,222669,,,,,MAGNET1445: spot 148.81 dist -1.19 (outside 0.75); expiry 12/4; VIX 18.9
+2026-12-03,SPY,2026-12-03,739,CLOSE,,,,,,pin-hit,close 739.18 vs MAGNET1445 739 dist +0.18 (conditions not met; VIX<20 tier)
+2026-12-03,NVDA,2026-12-04,150,CLOSE,,,,,,near,close 150.57 vs MAGNET1445 150 dist +0.57 (within 0.75; not expiry day)
+2026-12-04,SPY,2026-12-04,750,C,42638,,1,,,,OCC OI 12/3 EOD; open 734.13 (-0.68% gap) -> 731.20 at 09:50 (-3.03sd); MaxPain 734; netGEX -2.65B; 1sd +-6.1; VIX 19.4; NFP -6K + OpenAI revenue miss; trend >=5/8 down
+2026-12-04,SPY,2026-12-04,730,C+P,30669,,2,,,,LOD 730.47 testing
+2026-12-04,SPY,2026-12-04,745,C,30052,,3,,,,
+2026-12-04,SPY,2026-12-04,735,C+P,26611,,4,,,,broken at open
+2026-12-04,SPY,2026-12-04,740,C+P,26349,,5,,,,
+2026-12-04,NVDA,2026-12-04,140,C+P,32374,,1,,,,0DTE; open 139.60 (-7.3% gap) -> 138.83 (-7.8%); MaxPain 150; netGEX -0.13B; IV 129%; 1sd +-4.7
+2026-12-04,NVDA,2026-12-04,135,C+P,23206,,2,,,,
+2026-12-04,NVDA,2026-12-04,143,C+P,9385,,3,,,,
+2026-12-04,NVDA,2026-12-04,142,C+P,7925,,4,,,,
+2026-12-04,NVDA,2026-12-04,141,C+P,7422,,5,,,,
