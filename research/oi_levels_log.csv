@@ -309,3 +309,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-07,NVDA,2026-12-07,128,C+P,1868,,5,,,,
 2026-12-07,SPY,2026-12-07,726,C,,,,,,ZONE1145,"9:50 zone 725-725.6 not reached; post-9:50 high 724.79 at 10:11; new LOD 719.62 at 11:40; VWAP 722.98; 1σ 1.01 expanding; VIX 24.0; Schwab token refused (HTTP 503) so no chain/volume walls"
 2026-12-07,NVDA,2026-12-07,130,P,,,,,,STATUS1145,"no trade; NVDA 130.67 above VWAP 129.65 (+0.83σ) and above broken 130P wall; HOD 132.46 at 10:58; Schwab unavailable"
+2026-12-07,SPY,2026-12-07,724,C,,,,,,ZONE1345,"11:45 zone 722.5-723: touched 722.53 at 11:56 then faded to LOD 718.98 (~13:00); model credit at 722.5 ~0.26-0.30 < 0.35 min so not taken; 13:45 721.24, VWAP 722.16, 1σ 1.27 at 12:01 -> 1.60 expanding; trend ~4/8; no pin; Schwab still 503"
+2026-12-07,NVDA,2026-12-07,130,P,,,,,,STATUS1345,"no pin: 1σ 1.23 -> 1.13 (-8%, <10%); gap -7% + headlines + VIX>20 => trend >=3; NVDA 129.77 = VWAP; Schwab 503, no magnet"
