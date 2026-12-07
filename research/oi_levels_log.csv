@@ -313,3 +313,18 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-07,NVDA,2026-12-07,130,P,,,,,,STATUS1345,"no pin: 1σ 1.23 -> 1.13 (-8%, <10%); gap -7% + headlines + VIX>20 => trend >=3; NVDA 129.77 = VWAP; Schwab 503, no magnet"
 2026-12-07,SPY,2026-12-07,720,P,,566391,,,,MAGNET1347,"Schwab back (login to 12/14); magnet 720 (C193K+P566K); 721 second; call vol wall 722C 374K vs OI 508; put vol wall 720P; net GEX -2.27B; spot 720.96"
 2026-12-07,NVDA,2026-12-07,130,P,,163978,,,,MAGNET1347,"magnet 130 (C139K+P164K); call vol wall 132C 148K vs OI 2645; net GEX -148M; spot 129.80; no pin (trend>=3)"
+2026-12-07,SPY,2026-12-07,740,C+P,21646,20613,1,no,,untested,"HOD 725.64; result1445"
+2026-12-07,SPY,2026-12-07,733,C+P,13785,53859,2,no,,untested,result1445
+2026-12-07,SPY,2026-12-07,735,C+P,13553,32473,3,no,,untested,result1445
+2026-12-07,SPY,2026-12-07,730,C+P,13228,127490,4,no,,untested,result1445
+2026-12-07,SPY,2026-12-07,710,P,11265,111032,5,no,,untested,"LOD 718.98; result1445"
+2026-12-07,NVDA,2026-12-07,130,P,26907,347082,1,yes,09:30,broken then reclaimed -> pivot/magnet,"broke at open (LOD 126.54), back above by ~10:00, oscillated 129-131 all afternoon; result1445"
+2026-12-07,NVDA,2026-12-07,132,C+P,2844,177298,2,yes,10:58,resistance,"HOD 132.46 rejected; result1445"
+2026-12-07,NVDA,2026-12-07,127,C+P,2792,80512,3,yes,09:3x,broken then reclaimed -> support,"LOD 126.54 at open; result1445"
+2026-12-07,NVDA,2026-12-07,133,C+P,2781,95875,4,no,,untested,result1445
+2026-12-07,NVDA,2026-12-07,128,C+P,1868,114002,5,yes,09:3x,support,"lows 128.76 after 09:53; result1445"
+2026-12-07,SPY,2026-12-07,722,C,508,444985,,yes,11:56,held,"VOLWALL call 876x OI; 722.53 high then rejected; price 719.28 at 14:45"
+2026-12-07,SPY,2026-12-07,720,P,10525,746683,,yes,14:3x,broken,"VOLWALL put 71x OI; 14:45 spot 719.28 below"
+2026-12-07,NVDA,2026-12-07,130,C,281,170025,,yes,,held as pivot,"VOLWALL call 605x OI; put side 130P 177K = 6.6x OI (not a wall)"
+2026-12-07,SPY,2026-12-07,720,C+P,,1046680,,,,MAGNET1445,"spot 719.28 dist -0.72; P(close within ±1.5) ~54% model; 1σ 12:01 1.27 /13:32 1.60 /14:32 1.61 expanding; trend 5/8; VIX 23.91 (20-25 tier): no pin - 1σ expanding + trend; 13:47 722/723C zone not reached (hi 721.25)"
+2026-12-07,NVDA,2026-12-07,130,C+P,,347082,,,,MAGNET1445,"spot 129.13 dist -0.87; P(±0.75) ~36%; 1σ 1.23 -> 1.10 (-10.6%, contraction met) but trend >=4 (VIX up, GEX -, gap -7%, headlines); VIX 20-25 tier: no pin"
