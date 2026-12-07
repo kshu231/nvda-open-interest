@@ -297,3 +297,13 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-04,SPY,2026-12-04,730,CLOSE,,,,,,pin-miss,close 728.08 vs MAGNET1445 730 dist -1.92 (trend day; no pin sample)
 2026-12-04,NVDA,2026-12-04,140,CLOSE,,,,,,pin-miss,close 138.81 vs MAGNET1445 140 dist -1.19; VIX 20-25 'missed only trend<3' sample -> miss
 2026-12-01,NVDA,2026-12-02,157.5,CLOSE-FIX,,,,,,,Yahoo daily close 156.67 (earlier row used 156.42 meta value); dist -0.83 still a miss
+2026-12-07,SPY,2026-12-07,740,C+P,21646,,1,,,,OCC OI 12/4 EOD; open 723.27 (-0.66% gap) -> 723.41 at 09:50; MaxPain 732; netGEX -1.55B; 1sd +-5.5; VIX 22.4 rising; trend >=3 down; FOMC 12/8-9, CPI 12/10; Schwab login expires 11:22 today
+2026-12-07,SPY,2026-12-07,733,C+P,13785,,2,,,,
+2026-12-07,SPY,2026-12-07,735,C+P,13553,,3,,,,
+2026-12-07,SPY,2026-12-07,730,C+P,13228,,4,,,,
+2026-12-07,SPY,2026-12-07,710,P,11265,,5,,,,
+2026-12-07,NVDA,2026-12-07,130,P,26907,,1,,,,0DTE (Mon expiry); open 128.84 (-7.2% gap) -> 129.35; isolated wall 130P 26.6K just broken; MaxPain 141; IV 114%; news: probes, delayed 10-Q, Taiwan export-control review, PT cut
+2026-12-07,NVDA,2026-12-07,132,C+P,2844,,2,,,,
+2026-12-07,NVDA,2026-12-07,127,C+P,2792,,3,,,,
+2026-12-07,NVDA,2026-12-07,133,C+P,2781,,4,,,,
+2026-12-07,NVDA,2026-12-07,128,C+P,1868,,5,,,,
