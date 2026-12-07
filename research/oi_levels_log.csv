@@ -311,3 +311,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-07,NVDA,2026-12-07,130,P,,,,,,STATUS1145,"no trade; NVDA 130.67 above VWAP 129.65 (+0.83σ) and above broken 130P wall; HOD 132.46 at 10:58; Schwab unavailable"
 2026-12-07,SPY,2026-12-07,724,C,,,,,,ZONE1345,"11:45 zone 722.5-723: touched 722.53 at 11:56 then faded to LOD 718.98 (~13:00); model credit at 722.5 ~0.26-0.30 < 0.35 min so not taken; 13:45 721.24, VWAP 722.16, 1σ 1.27 at 12:01 -> 1.60 expanding; trend ~4/8; no pin; Schwab still 503"
 2026-12-07,NVDA,2026-12-07,130,P,,,,,,STATUS1345,"no pin: 1σ 1.23 -> 1.13 (-8%, <10%); gap -7% + headlines + VIX>20 => trend >=3; NVDA 129.77 = VWAP; Schwab 503, no magnet"
+2026-12-07,SPY,2026-12-07,720,P,,566391,,,,MAGNET1347,"Schwab back (login to 12/14); magnet 720 (C193K+P566K); 721 second; call vol wall 722C 374K vs OI 508; put vol wall 720P; net GEX -2.27B; spot 720.96"
+2026-12-07,NVDA,2026-12-07,130,P,,163978,,,,MAGNET1347,"magnet 130 (C139K+P164K); call vol wall 132C 148K vs OI 2645; net GEX -148M; spot 129.80; no pin (trend>=3)"
