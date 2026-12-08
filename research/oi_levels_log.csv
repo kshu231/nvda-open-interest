@@ -328,3 +328,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-07,NVDA,2026-12-07,130,C,281,170025,,yes,,held as pivot,"VOLWALL call 605x OI; put side 130P 177K = 6.6x OI (not a wall)"
 2026-12-07,SPY,2026-12-07,720,C+P,,1046680,,,,MAGNET1445,"spot 719.28 dist -0.72; P(close within ±1.5) ~54% model; 1σ 12:01 1.27 /13:32 1.60 /14:32 1.61 expanding; trend 5/8; VIX 23.91 (20-25 tier): no pin - 1σ expanding + trend; 13:47 722/723C zone not reached (hi 721.25)"
 2026-12-07,NVDA,2026-12-07,130,C+P,,347082,,,,MAGNET1445,"spot 129.13 dist -0.87; P(±0.75) ~36%; 1σ 1.23 -> 1.10 (-10.6%, contraction met) but trend >=4 (VIX up, GEX -, gap -7%, headlines); VIX 20-25 tier: no pin"
+2026-12-07,SPY,2026-12-07,720,C+P,,,,,,CLOSE,"close 721.19 vs 14:45 magnet 720: +1.19 -> within ±1.5 (hit); VIX 20-25 tier"
+2026-12-07,NVDA,2026-12-07,130,C+P,,,,,,CLOSE,"close 130.87 vs 14:45 magnet 130: +0.87 -> outside ±0.75 (miss); within ±1.0; VIX 20-25 tier"
+2026-12-08,SPY,2026-12-08,720,C+P,14085,,1,,,,"OCC OI 12/7 EOD; open 722.21 (+0.14%) -> 725.40 at 09:50 (HOD, z +2.45); MaxPain 722; netGEX +0.99B; ATM iv 22%; EM ±4.27; no isolated wall"
+2026-12-08,SPY,2026-12-08,733,C+P,11853,,2,,,,
+2026-12-08,SPY,2026-12-08,715,C+P,9785,,3,,,,
+2026-12-08,SPY,2026-12-08,730,C+P,9731,,4,,,,
+2026-12-08,SPY,2026-12-08,732,C+P,9278,,5,,,,
+2026-12-08,NVDA,2026-12-09,130,C+P,19774,,1,,,,"nearest expiry 12/9 (FOMC day); open 131.29 -> 131.70; HOD 132.93 LOD 130.62; MaxPain 133; netGEX +7M; iv 92%; EM ±7.09 to 12/9; 130 not isolated (5.6x)"
+2026-12-08,NVDA,2026-12-09,133,C+P,8414,,2,,,,
+2026-12-08,NVDA,2026-12-09,135,C+P,7932,,3,,,,
+2026-12-08,NVDA,2026-12-09,128,C+P,3577,,4,,,,
+2026-12-08,NVDA,2026-12-09,129,C+P,3517,,5,,,,
