@@ -340,3 +340,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-08,NVDA,2026-12-09,135,C+P,7932,,3,,,,
 2026-12-08,NVDA,2026-12-09,128,C+P,3577,,4,,,,
 2026-12-08,NVDA,2026-12-09,129,C+P,3517,,5,,,,
+2026-12-08,SPY,2026-12-08,725,C,6105,244536,,yes,09:54,resistance,"STATUS1145 VOLWALL call 40x OI; HOD 725.82 at 09:54 then reversal to LOD 719.36 (11:06); 720 tested 11:06 and reclaimed; spot 720.67 < VWAP 722.11; 1σ 10:00 1.01 /11:00 1.41 /11:31 1.57 expanding; trend 4/8 down; GEX -0.73B; magnet 720 (445K); 9:50 put zone void (trend flipped), 725.3-725.6 call zone not retested; no trade"
+2026-12-08,NVDA,2026-12-09,130,C+P,19774,54423,,yes,11:05,broken -> resistance,"STATUS1145 130 lost ~11:05, not reclaimed; LOD 128.75 (11:20); spot 129.45 < VWAP 130.81; 1σ 0.40 -> 0.93 expanding; trend 4/8 down; no vol wall >=30x (132C 16x, 130P 3x); no trade"
