@@ -344,3 +344,18 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-08,NVDA,2026-12-09,130,C+P,19774,54423,,yes,11:05,broken -> resistance,"STATUS1145 130 lost ~11:05, not reclaimed; LOD 128.75 (11:20); spot 129.45 < VWAP 130.81; 1σ 0.40 -> 0.93 expanding; trend 4/8 down; no vol wall >=30x (132C 16x, 130P 3x); no trade"
 2026-12-08,SPY,2026-12-08,723,C+P,,878082,,,,MAGNET1345,"spot 723.55 > VWAP 722.28; trend 2/8 (higher lows since 11:06, QQQ stronger); VIX 21.87 falling (20-25 tier); 1σ 11:31 1.57 -> 1.42 (-9.6%, <10% not met); within ±1.5 of 723 since 11:54; GEX +0.79B; 720/723/726C fly model 1.66, P(zone 721.66-724.34) 52%, est 60% (magnet history) vs BE ~71% -> no edge; no pin (pin-lite sample)"
 2026-12-08,NVDA,2026-12-09,130,C+P,,83793,,,,MAGNET1345,"spot 131.17 > VWAP 130.70, 130 reclaimed; 1σ 0.96 -> 0.87 (-9.4%); nearest expiry 12/9 = FOMC day, no 0DTE -> no pin"
+2026-12-08,SPY,2026-12-08,720,C+P,14085,748403,1,yes,11:06,held (brief undercut to 719.36 then reclaimed),result1445
+2026-12-08,SPY,2026-12-08,733,C+P,11853,33175,2,no,,untested,"HOD 725.82; result1445"
+2026-12-08,SPY,2026-12-08,715,C+P,9785,146907,3,no,,untested,result1445
+2026-12-08,SPY,2026-12-08,730,C+P,9731,113012,4,no,,untested,result1445
+2026-12-08,SPY,2026-12-08,732,C+P,9278,37561,5,no,,untested,result1445
+2026-12-08,NVDA,2026-12-09,130,C+P,19774,100822,1,yes,11:05,broken then reclaimed (~12:40) -> pivot,result1445
+2026-12-08,NVDA,2026-12-09,133,C+P,8414,37267,2,no,,untested,"HOD 132.93; result1445"
+2026-12-08,NVDA,2026-12-09,135,C+P,7932,49079,3,no,,untested,result1445
+2026-12-08,NVDA,2026-12-09,128,C+P,3577,21893,4,no,,untested,"LOD 128.75; result1445"
+2026-12-08,NVDA,2026-12-09,129,C+P,3517,44494,5,yes,11:20,broken briefly then reclaimed -> support,result1445
+2026-12-08,SPY,2026-12-08,724,C,4469,618449,,yes,14:28,testing,"VOLWALL call 138x OI; 725C wall (40x) rejected 09:54; 14:28-14:45 hi 725.00; spot 724.17"
+2026-12-08,SPY,2026-12-08,720,P,10154,605451,,yes,11:06,held,"VOLWALL put 60x OI"
+2026-12-08,NVDA,2026-12-09,131,C,2467,55045,,,,none,"no vol wall >=30x (131C 22x, 130P 5x)"
+2026-12-08,SPY,2026-12-08,723,C+P,,1112840,,,,MAGNET1445,"spot 724.17 dist +1.17; P(close ±1.5) ~51%; 1σ 12:01 1.55 /13:32 1.43 /14:33 1.47 (-6% from 1.57 high, re-expanding); in ±1.5 only since 14:28; trend 2/8; VIX 21.62 (20-25 tier); 723 fly 3w model 1.44 -> no pin"
+2026-12-08,NVDA,2026-12-09,130,C+P,,100822,,,,MAGNET1445,"spot 130.71 dist +0.71; expiry 12/9 (FOMC) so no same-day pin; 1σ 0.96 -> 0.84 (-12.5%); trend ~1/8"
