@@ -359,3 +359,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-08,NVDA,2026-12-09,131,C,2467,55045,,,,none,"no vol wall >=30x (131C 22x, 130P 5x)"
 2026-12-08,SPY,2026-12-08,723,C+P,,1112840,,,,MAGNET1445,"spot 724.17 dist +1.17; P(close ±1.5) ~51%; 1σ 12:01 1.55 /13:32 1.43 /14:33 1.47 (-6% from 1.57 high, re-expanding); in ±1.5 only since 14:28; trend 2/8; VIX 21.62 (20-25 tier); 723 fly 3w model 1.44 -> no pin"
 2026-12-08,NVDA,2026-12-09,130,C+P,,100822,,,,MAGNET1445,"spot 130.71 dist +0.71; expiry 12/9 (FOMC) so no same-day pin; 1σ 0.96 -> 0.84 (-12.5%); trend ~1/8"
+2026-12-08,SPY,2026-12-08,723,C+P,,,,,,CLOSE,"close 724.36 vs 14:45 magnet 723: +1.36 -> within ±1.5 (hit); VIX 20-25 tier"
+2026-12-08,NVDA,2026-12-09,130,C+P,,,,,,CLOSE,"close 129.86 vs 14:45 magnet 130: -0.14 -> within ±0.75 (hit; not expiry day); VIX 20-25 tier"
+2026-12-09,SPY,2026-12-09,715,P,76453,,1,,,,"OCC OI 12/8 EOD; ISOLATED put wall; FOMC 14:00; open 723.25 (-0.15%) -> 726.70 at 09:50 (z +1.92); MaxPain 725; netGEX -0.29B; ATM iv 39% (event); EM ±7.46"
+2026-12-09,SPY,2026-12-09,705,P,73799,,2,,,,ISOLATED put wall
+2026-12-09,SPY,2026-12-09,725,C+P,11729,,3,,,,
+2026-12-09,SPY,2026-12-09,730,C+P,10685,,4,,,,
+2026-12-09,SPY,2026-12-09,738,C+P,10393,,5,,,,
+2026-12-09,NVDA,2026-12-09,130,C+P,24524,,1,,,,"0DTE; FOMC + 10-Q deadline today (not confirmed filed at 09:50); open 130.92 -> 131.68; HOD 134.39 LOD 129.71; MaxPain 131; iv 141%; EM ±4.91; no isolated wall"
+2026-12-09,NVDA,2026-12-09,135,C+P,14746,,2,,,,
+2026-12-09,NVDA,2026-12-09,131,C+P,13023,,3,,,,
+2026-12-09,NVDA,2026-12-09,133,C+P,10904,,4,,,,
+2026-12-09,NVDA,2026-12-09,129,C+P,10631,,5,,,,
