@@ -371,3 +371,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-09,NVDA,2026-12-09,131,C+P,13023,,3,,,,
 2026-12-09,NVDA,2026-12-09,133,C+P,10904,,4,,,,
 2026-12-09,NVDA,2026-12-09,129,C+P,10631,,5,,,,
+2026-12-09,SPY,2026-12-09,725,C+P,11729,288391,3,yes,10:30,broken -> just below,"STATUS1145 pre-FOMC; HOD 727.64 (10:11); spot 724.29 < VWAP 725.25; 1σ 10:00 1.54 /11:00 1.34 /11:30 1.26 contracting; trend 2/8; magnet 725; vol walls 727C 33x, 725P 35x (now above price); GEX -0.97B; ATM iv 40%; no zones set (FOMC) -> no trade"
+2026-12-09,NVDA,2026-12-09,135,C+P,14746,81988,2,no,,magnet,"STATUS1145 spot 133.09 > VWAP 132.07; trend 3/8 up (events, higher lows, SMH +2.1%); magnets 135/132/133; 132P 29x (no wall); iv 149%; 10-Q not confirmed filed; no trade"
