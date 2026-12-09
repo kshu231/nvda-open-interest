@@ -375,3 +375,18 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-09,NVDA,2026-12-09,135,C+P,14746,81988,2,no,,magnet,"STATUS1145 spot 133.09 > VWAP 132.07; trend 3/8 up (events, higher lows, SMH +2.1%); magnets 135/132/133; 132P 29x (no wall); iv 149%; 10-Q not confirmed filed; no trade"
 2026-12-09,SPY,2026-12-09,725,C+P,,364354,,,,MAGNET1345,"pre-FOMC; spot 723.29 < VWAP 724.64; 1σ 12:00 1.28 -> 1.46 expanding; trend 4/8 down (GEX -1.21B, FOMC, below VWAP, 1σ up); VIX 21.43 (20-25 tier); vol walls 725C 26x, 724P 47x (broken); ATM iv 50%; no pin"
 2026-12-09,NVDA,2026-12-09,132,C+P,,111258,,,,MAGNET1345,"spot 132.13 = VWAP; 1σ 1.03 -> 0.97 (-6%); events FOMC + 10-Q; 132P 44x; ATM iv 190%; no pin"
+2026-12-09,SPY,2026-12-09,715,P,76453,298381,1,no,,untested (approached),"ISOLATED; post-FOMC LOD 716.68 at 14:19; result1445"
+2026-12-09,SPY,2026-12-09,705,P,73799,80080,2,no,,untested,"ISOLATED; result1445"
+2026-12-09,SPY,2026-12-09,725,C+P,11729,439914,3,yes,10:30,broken -> resistance,result1445
+2026-12-09,SPY,2026-12-09,730,C+P,10685,182276,4,no,,untested,"HOD 727.64; result1445"
+2026-12-09,SPY,2026-12-09,738,C+P,10393,39831,5,no,,untested,result1445
+2026-12-09,NVDA,2026-12-09,130,C+P,24524,93850,1,yes,09:30,held (LOD 129.71),result1445
+2026-12-09,NVDA,2026-12-09,135,C+P,14746,129107,2,no,,untested,"HOD 134.39; result1445"
+2026-12-09,NVDA,2026-12-09,131,C+P,13023,79923,3,yes,,pivot,"spot ~131; result1445"
+2026-12-09,NVDA,2026-12-09,133,C+P,10904,120303,4,yes,10:46,broken above then lost (14:00) -> resistance,result1445
+2026-12-09,NVDA,2026-12-09,129,C+P,10631,42119,5,no,,untested,result1445
+2026-12-09,SPY,2026-12-09,725,C,7058,254185,,yes,10:30,held as resistance,"VOLWALL call 36x"
+2026-12-09,SPY,2026-12-09,720,P,7554,222970,,yes,14:10,broken,"VOLWALL put 30x; post-FOMC low 716.68; spot 719.61"
+2026-12-09,NVDA,2026-12-09,133,C,4987,85443,,,,none,"no vol wall >=30x (133C 17x, 130P 6x)"
+2026-12-09,SPY,2026-12-09,720,C+P,,298381,,,,MAGNET1445,"post-FOMC drop 723.4 -> 716.68; spot 719.89; day magnet 725 (440K) -5.1 away, local magnet 720 (298K) dist -0.1, P(±1.5) ~27%; 1σ 12:00 1.28 /13:31 1.46 /14:31 2.68; trend >=5/8 down; VIX 22.75 rising (20-25 tier); GEX -3.05B; no pin; 14:45 call-spread plan needed VIX<20 -> not met"
+2026-12-09,NVDA,2026-12-09,132,C+P,,129390,,,,MAGNET1445,"spot 131.17 dist -0.83; P(±0.75) ~16%; iv 238%; 1σ 1.03 -> 0.96; 10-Q still pending; no pin"
