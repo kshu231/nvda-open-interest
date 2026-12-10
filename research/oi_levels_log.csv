@@ -402,3 +402,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-10,NVDA,2026-12-11,132,C+P,10470,,3,,,,
 2026-12-10,NVDA,2026-12-11,133,C+P,9603,,4,,,,
 2026-12-10,NVDA,2026-12-11,134,C+P,7150,,5,,,,
+2026-12-10,SPY,2026-12-10,715,C+P,17396,289740,3,yes,10:30,broken -> resistance (retest 715.98 at 10:45 rejected),"STATUS1145 selloff -2.0%; HOD 725.58 09:41, post-09:50 hi 724.01 -> 725-725.5 call zone not triggered; LOD 709.42; VWAP 716.80; 1σ 10:00 1.98 /11:00 3.50 /11:30 3.91 expanding; trend ~7/8 down; VIX 23.57 (+13.7%); GEX -2.79B; magnets 715/710/720; vol wall 720C 37x; 720 also broken; no trade (no 9:50 zone for downtrend - note for review)"
+2026-12-10,NVDA,2026-12-11,130,C+P,35744,90273,1,yes,10:05,broken -> resistance,"STATUS1145 -4.4%; LOD 126.88; VWAP 129.62; 1σ 0.31 -> 1.78; trend ~6/8 down; magnets 128/125/129; no vol wall >=30x; no trade"
