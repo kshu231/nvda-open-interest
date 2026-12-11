@@ -2,6 +2,16 @@
 
 Adopted by the owner; each daily review applies these. Newest first.
 
+## 2026-12-11 (owner approved: "都采用")
+From the week-of-11/30 proposals:
+1. Pin-lite samples: when every pin condition except 1σ is met and 1σ has risen no more than 10% from the midday value, log a pin-lite paper sample (no trade). Review after 2 more weeks.
+2. Entry zones: each 9:50 zone states the expected credit at the confirmation price; drop the zone if that credit implies a breakeven above the market-implied win rate.
+3. FOMC days: no 0DTE entries after 13:00 and no pins. CPI days: count the open as an event (score ④).
+4. NVDA magnet: do not trade off NVDA magnets on days with NVDA-specific headlines.
+From the week of 12/7:
+5. The 9:50 plan writes trend-aligned zones for both directions (a rebound-to-tested-resistance call zone for a down day and a pullback-to-tested-support put zone for an up day, the latter only when VIX < 25), so a trend day that develops after 9:50 still has a planned entry.
+6. Fading a rebound with a call spread before noon also needs VWAP turned down (price below VWAP on the 5-minute close at entry); a counter-VWAP rebound is not a tested-resistance setup.
+
 ## 2026-11-30 (from week of 11/23 review)
 1. Mid-week Friday-OI study ended (two weeks, no edge). The one open paper trade (11/30 740/741C) is still settled on Fri 12/4; no new entries.
 2. Volume wall = the strike near spot with the day's largest call volume (or put volume), and only if that volume is >= 30x its OI.
