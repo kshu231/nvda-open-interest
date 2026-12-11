@@ -420,3 +420,15 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-10,NVDA,2026-12-11,128,C,1336,50524,,yes,,held as resistance,"VOLWALL call 38x OI"
 2026-12-10,SPY,2026-12-10,710,C+P,,595517,,,,MAGNET1445,"spot 706.33; magnet 710 dist -3.67 P(±1.5) ~20%; 705 dist +1.33 P ~33%; 1σ 12:00 4.52 /13:31 5.17 /14:31 5.60 expanding; trend ~7/8 down; VIX 25.58 (>=25 tier); no pin"
 2026-12-10,NVDA,2026-12-11,125,C+P,,90955,,,,MAGNET1445,"spot 126.31; magnets 125/128; 12/11 expiry; VIX>=25 tier; no pin"
+2026-12-10,SPY,2026-12-10,710,C+P,,,,,,CLOSE,"close 703.50 vs 14:45 magnet 710: -6.50 miss; vs 705: -1.50 edge; VIX>=25 tier"
+2026-12-10,NVDA,2026-12-11,125,C+P,,,,,,CLOSE,"close 125.57 vs 14:45 magnet 125: +0.57 (within ±0.75; not expiry day); VIX>=25 tier"
+2026-12-11,SPY,2026-12-11,720,C+P,36712,,1,,,,"OCC OI 12/10 EOD; open 704.19 (+0.10%) -> 703.74 at 09:50; HOD 706.20 (09:34) LOD 702.31; MaxPain 712; netGEX -1.49B; ATM iv 42%; EM ±7.79; VIX 25.49 (>=25 tier); no isolated wall"
+2026-12-11,SPY,2026-12-11,710,C+P,30362,,2,,,,
+2026-12-11,SPY,2026-12-11,705,C+P,26599,,3,,,,
+2026-12-11,SPY,2026-12-11,715,C+P,25295,,4,,,,
+2026-12-11,SPY,2026-12-11,685,P,24465,,5,,,,
+2026-12-11,NVDA,2026-12-11,125,C+P,29476,,1,,,,"0DTE Friday; open 125.72 -> 125.16; HOD 126.48 LOD 123.88; MaxPain 130; netGEX -53M; iv 103%; EM ±3.43; 125 put-heavy (P25.4K), not isolated"
+2026-12-11,NVDA,2026-12-11,126,C+P,15612,,2,,,,
+2026-12-11,NVDA,2026-12-11,127,C+P,14314,,3,,,,
+2026-12-11,NVDA,2026-12-11,128,C+P,13786,,4,,,,
+2026-12-11,NVDA,2026-12-11,122,P,8224,,5,,,,
