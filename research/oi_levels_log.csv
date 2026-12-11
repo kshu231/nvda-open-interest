@@ -453,3 +453,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-11,NVDA,2026-12-11,130,C,30569,206694,,,,none,"no vol wall >=30x (130C 7x, 127P 18x)"
 2026-12-11,SPY,2026-12-11,710,C+P,,773127,,,,MAGNET1445,"spot 707.91 dist -2.09; P(close 710±1.5) ~35%; 1σ 12:03 2.45 /13:33 2.58 /14:36 2.46 (-5% from 2.59 high); left ±1.5 zone; VIX 23.34 (20-25 tier); no pin"
 2026-12-11,NVDA,2026-12-11,127,C+P,,278819,,,,MAGNET1445,"spot 128.84 dist +1.84 (HOD 128.92 now); P(127±0.75) ~20%; 1σ expanding 0.65 -> 1.18; trend up; no pin"
+2026-12-11,SPY,2026-12-11,710,C+P,,,,,,CLOSE,"close 705.36 vs 14:45 magnet 710: -4.64 miss; VIX 20-25 tier"
+2026-12-11,NVDA,2026-12-11,127,C+P,,,,,,CLOSE,"close 127.53 vs 14:45 magnet 127: +0.53 (±0.75 hit, ±0.5 miss); VIX 20-25 tier"
