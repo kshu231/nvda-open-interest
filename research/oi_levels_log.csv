@@ -432,3 +432,7 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-11,NVDA,2026-12-11,127,C+P,14314,,3,,,,
 2026-12-11,NVDA,2026-12-11,128,C+P,13786,,4,,,,
 2026-12-11,NVDA,2026-12-11,122,P,8224,,5,,,,
+2026-12-11,SPY,2026-12-11,707,C,,,,yes,10:25,ZONE-A paper,"zone 705.8-706.2: 10:25 5m bar H705.96 C705.33 (upper wick) -> paper entry 707/708C ~0.41 at 10:30; stop 5m close >707 hit 10:50 bar (C707.76) -> exit ~0.54; paper -0.13 x7 = -$91"
+2026-12-11,SPY,2026-12-11,711,C,,,,yes,11:20,ZONE-B blocked,"zone 709.6-710: 11:20/11:25 bars H710.20/710.33 C709.73/709.99 -> would enter 711/712C ~0.38; not allowed (A already taken, max one; and trend 5/8 up = counter-trend); hypothetical value 0.30 at 11:46 (+0.08)"
+2026-12-11,SPY,2026-12-11,710,C+P,30362,296048,2,yes,11:30,broken briefly (HOD 711.43) then lost -> resistance,"STATUS1145 rally +0.77%; LOD 701.80 (10:00); VWAP 705.77; 1σ 10:00 0.63 /11:01 1.52 /11:31 2.04 expanding; trend 5/8 UP; VIX 23.18 (-11.6%, back to 20-25 tier); GEX -0.63B; magnets 710/705/707; no vol wall >=30x (710C 16x)"
+2026-12-11,NVDA,2026-12-11,125,C+P,29476,174137,1,yes,10:30,broken below then reclaimed -> pivot,"STATUS1145 125.92 > VWAP 125.57; HOD 127.58 (11:33); magnets 125/126/127; no vol wall >=30x; no trade"
