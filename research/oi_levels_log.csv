@@ -438,3 +438,18 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-11,NVDA,2026-12-11,125,C+P,29476,174137,1,yes,10:30,broken below then reclaimed -> pivot,"STATUS1145 125.92 > VWAP 125.57; HOD 127.58 (11:33); magnets 125/126/127; no vol wall >=30x; no trade"
 2026-12-11,SPY,2026-12-11,710,C+P,,631581,,,,MAGNET1345,"spot 709.90 in 710±1.5 since 12:41 (66 min); 1σ 12:03 2.45 -> 13:33 2.58 (not contracting); trend 3/8 up (GEX -0.26B, above VWAP, SMH +3.75%); VIX 22.89 (20-25 tier); 710C 31x vol wall; no pin (1σ, trend); Friday window closed 13:00"
 2026-12-11,NVDA,2026-12-11,127,C+P,,233883,,,,MAGNET1345,"spot 128.31, HOD 128.57 13:33; z +2.19; 1σ 0.65 -> 1.01 expanding; trend up; no pin"
+2026-12-11,SPY,2026-12-11,720,C+P,36712,91132,1,no,,untested,"HOD 711.43; result1445"
+2026-12-11,SPY,2026-12-11,710,C+P,30362,773127,2,yes,11:30,broken briefly then lost -> resistance,result1445
+2026-12-11,SPY,2026-12-11,705,C+P,26599,447242,3,yes,10:30,broken up -> support,result1445
+2026-12-11,SPY,2026-12-11,715,C+P,25295,209981,4,no,,untested,result1445
+2026-12-11,SPY,2026-12-11,685,P,24465,58795,5,no,,untested,"LOD 701.80; result1445"
+2026-12-11,NVDA,2026-12-11,125,C+P,29476,224899,1,yes,09:48,broken then reclaimed -> support,result1445
+2026-12-11,NVDA,2026-12-11,126,C+P,15612,243951,2,yes,11:20,broken up -> support,result1445
+2026-12-11,NVDA,2026-12-11,127,C+P,14314,278819,3,yes,13:00,broken up -> support,result1445
+2026-12-11,NVDA,2026-12-11,128,C+P,13786,246887,4,yes,13:30,broken up (HOD 128.92),result1445
+2026-12-11,NVDA,2026-12-11,122,P,8224,44646,5,no,,untested,result1445
+2026-12-11,SPY,2026-12-11,710,C,14887,546347,,yes,11:30,held as resistance,"VOLWALL call 37x"
+2026-12-11,SPY,2026-12-11,708,P,3240,406543,,yes,14:4x,testing,"VOLWALL put 125x; spot 707.91 just below"
+2026-12-11,NVDA,2026-12-11,130,C,30569,206694,,,,none,"no vol wall >=30x (130C 7x, 127P 18x)"
+2026-12-11,SPY,2026-12-11,710,C+P,,773127,,,,MAGNET1445,"spot 707.91 dist -2.09; P(close 710±1.5) ~35%; 1σ 12:03 2.45 /13:33 2.58 /14:36 2.46 (-5% from 2.59 high); left ±1.5 zone; VIX 23.34 (20-25 tier); no pin"
+2026-12-11,NVDA,2026-12-11,127,C+P,,278819,,,,MAGNET1445,"spot 128.84 dist +1.84 (HOD 128.92 now); P(127±0.75) ~20%; 1σ expanding 0.65 -> 1.18; trend up; no pin"
