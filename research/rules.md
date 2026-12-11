@@ -2,6 +2,10 @@
 
 Adopted by the owner; each daily review applies these. Newest first.
 
+## 2026-12-11 evening (from week of 12/7 review; owner approved: "都采用")
+1. Stop study: for every paper or real call-spread entry, log two outcomes side by side: the current stop (5-minute close above the short strike) and a "hard stop at 2x credit only" variant. Review after 2-3 weeks before changing the stop rule.
+2. Quarterly expiration (triple witching, next Fri 12/18): count it as an event (score ④); pins only when VIX < 20 and every pin condition is met; magnets use the day's option volume, not opening OI.
+
 ## 2026-12-11 (owner approved: "都采用")
 From the week-of-11/30 proposals:
 1. Pin-lite samples: when every pin condition except 1σ is met and 1σ has risen no more than 10% from the midday value, log a pin-lite paper sample (no trade). Review after 2 more weeks.
