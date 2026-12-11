@@ -24,6 +24,9 @@ From the week of 12/7:
 - Opening OI: OCC end-of-day files on main, `git show origin/main:data/<SYM>_oi_<YYYYMMDD>.csv` (`expiry,strike,side,oi`).
 - Cboe delayed quotes are behind Cloudflare since 2026-11-20: do not work around it.
 - Intraday prices: Yahoo chart API.
+- Schwab login reminder (owner, 12/11): the owner renews the login by hand. Every review reads `loginExpires`. When it falls before the next trading day's close, remind the owner in that review (the 14:45 review the day before at the latest, and again at the next 9:50), with the command to run in a terminal in the repo folder on the Mac:
+  `.venv/bin/python schwab_login.py`
+  (it opens Schwab's login in the browser; after approving, copy the address of the page that fails to load and paste it into the terminal straight away; the service picks it up within 5 minutes). If the service is already expired, say so, keep reviewing with Yahoo + OCC, and give the same command.
 
 ## 2026-11-20 (from week of 11/16 review)
 1. VIX >= 25: no put credit spreads at all; only call credit spreads above a tested resistance. Suggest half size.
