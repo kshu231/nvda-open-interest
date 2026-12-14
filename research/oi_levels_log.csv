@@ -465,3 +465,5 @@ date,symbol,expiry,strike,type,oi_open,day_volume,rank_near_spot,tested,tested_t
 2026-12-14,NVDA,2026-12-14,128,C+P,9640,,3,,,,
 2026-12-14,NVDA,2026-12-14,127,C+P,8368,,4,,,,
 2026-12-14,NVDA,2026-12-14,132,C+P,8275,,5,,,,
+2026-12-14,SPY,2026-12-14,710,C+P,11660,435461,2,yes,09:48,resistance (HOD 711.64 and 10:30 710.17 rejected),"STATUS1145 reversal: spot 704.93 < VWAP 708.76 (z -2.42), LOD 705.05 11:45; 1σ 10:00 1.49 /11:01 1.25 /11:32 1.24 contracting; trend 4/8 down (GEX -0.67B, below VWAP, lower highs/lows, SMH weaker); VIX 22.38; vol walls 710C 30x resistance, 707P 89x broken; magnet 710; 712/713C zone not triggered (no rebound to 710 while below VWAP); Schwab login still expires 13:47"
+2026-12-14,NVDA,2026-12-14,128,C+P,9640,129963,3,yes,11:30,broken -> resistance,"STATUS1145 spot 126.68 < VWAP 128.10 (z -2.33); LOD 126.72; trend 3/8 down; 129C 31x vol wall (resistance); magnet 128; no trade"
